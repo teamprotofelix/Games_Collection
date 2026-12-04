@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f6fd">
+  <meta name="description" content="$description">
+  <title>EON GAMES — Living Arcade</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+</head>
+<body>
+  <a class="skip-link" href="#games">게임 목록으로 건너뛰기</a>
+  $header
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <p class="hero-label">LIVING ARCADE</p>
+          <h1>EON <em>GAMES</em></h1>
+          <p class="hero-copy">$count개의 게임을 골라 플레이하고, 먹선 수련장에서 직접 대련하세요.</p>
+          <a class="btn btn-primary" href="#games">게임 둘러보기 ↓</a>
+        </div>
+        <div class="hero-art">
+          <img src="assets/portal-hero.webp" alt="네온빛 아케이드와 게임 세계" width="1500" height="900" fetchpriority="high">
+          <span class="sprite sprite-cabinet" data-sprite="cabinet" aria-hidden="true"></span>
+          <span class="sprite sprite-ship" data-sprite="ship" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+    <section class="container world-section" id="games" aria-labelledby="gamesTitle">
+      <div class="section-heading">
+        <h2 id="gamesTitle">오늘의 게임 <span class="ghost-track" aria-hidden="true"><span class="sprite" data-sprite="ghost"></span></span></h2>
+        <button class="btn btn-random" id="randomBtn" type="button" hidden><span class="sprite" data-sprite="dice" aria-hidden="true"></span>랜덤 선택</button>
+      </div>
+      <div class="cards-grid" id="gameGrid">$cards</div>
+    </section>
+    <section class="dojo-section" id="dojo" aria-labelledby="dojoTitle">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="dojoTitle">먹선 수련장 <small>INK DOJO</small></h2>
+          <span class="sprite dojo-heart" data-sprite="heart" aria-hidden="true"></span>
+        </div>
+        <div class="dojo" id="inkDojo" data-mode="ready">
+          <div class="dojo-stage">
+            <canvas tabindex="0" aria-label="먹선 수련장 게임 화면" aria-describedby="dojoHelp"></canvas>
+            <div class="dojo-hud">
+              <div><span>무인</span><meter min="0" max="100" value="100" data-health="player" aria-label="무인 체력"></meter></div>
+              <div class="dojo-mode" data-mode-label>대련 준비</div>
+              <div><span>상대</span><meter min="0" max="100" value="100" data-health="enemy" aria-label="상대 체력"></meter></div>
+            </div>
+            <div class="dojo-message" data-message hidden><p data-message-text></p><button type="button" data-retry>재도전</button></div>
+            <div class="dojo-touch" aria-label="터치 조작" hidden>
+              <div><button type="button" data-input="left" aria-label="왼쪽으로 이동">◀</button><button type="button" data-input="right" aria-label="오른쪽으로 이동">▶</button></div>
+              <div><button type="button" data-input="evade">회피</button><button type="button" data-input="jump">점프</button><button type="button" data-input="hit">공격</button><button type="button" data-input="heavy">강공격</button></div>
+            </div>
+          </div>
+          <div class="dojo-bar">
+            <div class="dojo-stats"><span>점수 <b data-score>0</b></span><span>콤보 <b data-combo>0</b></span><span>최고 <b data-best>0</b></span></div>
+            <div class="dojo-buttons"><button type="button" data-start>직접 플레이</button><button type="button" data-pause disabled>일시정지</button><button type="button" data-demo disabled>시연으로</button><button type="button" data-sound aria-pressed="false">소리 켜기</button></div>
+          </div>
+          <p id="dojoHelp">A / D 또는 ← → 이동 · Shift 달리기 · J 공격 · U 강공격 · K 점프 · L 회피 · P / Esc 일시정지</p>
+          <p class="dojo-fallback" data-fallback hidden>이 브라우저에서 3D 화면을 표시할 수 없습니다. <a href="https://game-ink-fist.moip.ai.kr/" target="_blank" rel="noopener noreferrer">먹선의 무인 열기 ↗</a></p>
+          <noscript><p>수련장을 플레이하려면 JavaScript를 켜세요.</p></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+  $footer
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data/games.js" defer></script>
+  <script src="detail.js" defer></script>
+  <script src="app.js" defer></script>
+  <script type="module" src="minigame/ink-dojo/main.js"></script>
+</body>
+</html>
