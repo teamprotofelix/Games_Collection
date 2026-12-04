@@ -1,0 +1,112 @@
+{
+  "cabinet": {
+    "file": "cabinet.webp",
+    "frames": 8,
+    "width": 192,
+    "height": 192,
+    "pivot": [
+      96,
+      96
+    ],
+    "duration_ms": 1000
+  },
+  "ghost": {
+    "file": "ghost.webp",
+    "frames": 8,
+    "width": 192,
+    "height": 192,
+    "pivot": [
+      96,
+      96
+    ],
+    "duration_ms": 1000
+  },
+  "coin": {
+    "file": "coin.webp",
+    "frames": 8,
+    "width": 192,
+    "height": 192,
+    "pivot": [
+      96,
+      96
+    ],
+    "duration_ms": 1000
+  },
+  "dice": {
+    "file": "dice.webp",
+    "frames": 8,
+    "width": 192,
+    "height": 192,
+    "pivot": [
+      96,
+      96
+    ],
+    "duration_ms": 1000
+  },
+  "heart": {
+    "file": "heart.webp",
+    "frames": 8,
+    "width": 192,
+    "height": 192,
+    "pivot": [
+      96,
+      96
+    ],
+    "duration_ms": 1000
+  },
+  "ship": {
+    "file": "ship.webp",
+    "frames": 8,
+    "width": 192,
+    "height": 192,
+    "pivot": [
+      96,
+      96
+    ],
+    "duration_ms": 1000
+  },
+  "slime": {
+    "file": "slime.webp",
+    "frames": 8,
+    "width": 192,
+    "height": 192,
+    "pivot": [
+      96,
+      96
+    ],
+    "duration_ms": 1000
+  },
+  "robot": {
+    "file": "robot.webp",
+    "frames": 8,
+    "width": 192,
+    "height": 192,
+    "pivot": [
+      96,
+      96
+    ],
+    "duration_ms": 1000
+  },
+  "gamepad": {
+    "file": "gamepad.webp",
+    "frames": 8,
+    "width": 192,
+    "height": 192,
+    "pivot": [
+      96,
+      96
+    ],
+    "duration_ms": 1000
+  },
+  "gem": {
+    "file": "gem.webp",
+    "frames": 8,
+    "width": 192,
+    "height": 192,
+    "pivot": [
+      96,
+      96
+    ],
+    "duration_ms": 1000
+  }
+}

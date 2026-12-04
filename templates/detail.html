@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f6fd">
+  <meta name="description" content="$description">
+  <title>$name | EON GAMES</title>
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  $header
+  <main id="main" class="container detail">
+    <a class="back-link" href="../index.html#games">← 모든 게임</a>
+    <div class="detail-hero">
+      <div>
+        <p class="genre-chip">$genre $mode</p>
+        <h1>$name</h1>
+        <p class="game-en">$english</p>
+        <p>$description</p>
+        <div class="detail-actions">$play $repo</div>
+      </div>
+      <img src="../$art" alt="$name 대표 아트">
+    </div>
+    <div class="detail-content">
+      <div><section class="detail-block"><h2>어떤 게임인가요?</h2><p>$world</p></section>$steps $controls $tips</div>
+      <aside class="detail-block"><h2>주요 특징</h2><ul>$features</ul></aside>
+    </div>
+    <nav class="next-grid" aria-label="다른 게임"><a href="$previous_id.html">← $previous</a><a href="$following_id.html">$following →</a></nav>
+  </main>
+  $footer
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="../detail.js" defer></script>
+</body>
+</html>

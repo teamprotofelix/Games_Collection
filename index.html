@@ -1,34 +1,202 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d1c"><meta name="description" content="EON Games — 마녀의 사냥, 2045 크로노 스트라이커, 스파이더 아케이드, 스킬 코어, 별빛 공녀, 금광을 찾아서, 배틀최강전, 심사기준 스트라이커, 마녀의 여행를 한곳에서 만나세요."><title>EON GAMES — 8개의 세계, 하나의 포털</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css"><meta property="og:title" content="EON Games · 게임 포털"><meta property="og:description" content="서로 다른 게임 세계. 원하는 게임을 찾아 바로 플레이하세요."><meta property="og:type" content="website"></head><body><a class="skip-link" href="#games">게임 목록으로 건너뛰기</a><header class="site-header"><div class="container header-row"><a class="brand" href="./index.html" aria-label="EON Games 홈"><span class="brand-mark" aria-hidden="true">E</span><span class="brand-copy"><b>EON<span>GAMES</span></b><small>INDEPENDENT GAME COLLECTION</small></span></a><nav class="site-nav" aria-label="주요 메뉴"><a class="nav-link active" href="#games">게임 둘러보기</a><a class="nav-link" href="#how">이용 안내</a><a class="nav-link nav-outline" href="https://github.com/teamprotofelix" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav><div class="mobile-nav-list"><a class="mobile-nav-link" href="#games">게임 목록</a><a class="mobile-nav-link" href="#how">이용 안내</a></div></div></header>
-<main><section class="hero"><div class="hero-grid-lines" aria-hidden="true"></div><div class="container hero-inner"><div class="hero-copy"><p class="eyebrow"><span class="pulse-dot"></span> A WORLD OF PLAY · 2026</p><h1>9개의 세계.<br><em>플레이는 한곳에서.</em></h1><p class="hero-desc">마녀의 마법과 힐링 산책부터 시간여행 슈팅, 카드 전략과 서부 탐험까지. 오늘 즐길 세계를 골라보세요.</p><div class="hero-ctas"><a class="btn btn-primary btn-large" href="#games">모든 게임 탐색 <span aria-hidden="true">↘</span></a><button class="btn btn-ghost btn-large" id="randomBtn" type="button">✦ 랜덤 게임 추천</button></div><div class="hero-stats"><div><strong>09</strong><span>GAME WORLDS</span></div><div><strong>05</strong><span>GENRES</span></div><div><strong>∞</strong><span>FUN TO EXPLORE</span></div></div></div><div class="hero-visual"><img src="assets/portal-hero.webp" alt="밤하늘의 네온빛 게임 세계 포털과 아케이드 조작판" width="1500" height="900" fetchpriority="high"><div class="hero-floating hero-floating-top"><span>●</span> EON LIBRARY <b>9 GAMES IN THE COLLECTION</b></div><div class="hero-floating hero-floating-bottom"><span>✦</span><div><b>CHOOSE YOUR ADVENTURE</b><small>YOUR NEXT GAME IS ONE CLICK AWAY</small></div></div></div></div><div class="container hero-note">* 각 게임은 독립 사이트에서 실행되며 인터넷 연결이 필요합니다.</div></section>
-<section class="world-section" id="games"><div class="container"><div class="section-heading"><div><p class="eyebrow">EXPLORE THE COLLECTION</p><h2>게임 라이브러리 <span>09</span></h2><p>장르를 고르거나 이름으로 검색하세요. <b>게임 안내</b>에서 방법을 읽고 바로 시작할 수 있습니다.</p></div><span class="section-spark" aria-hidden="true">✳</span></div>
-<div class="toolbar" role="search"><label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">게임 검색</span><input type="search" id="searchInput" placeholder="게임 이름, 장르, 키워드 검색" autocomplete="off" spellcheck="false"><kbd>/</kbd></label><div class="toolbar-bottom"><div class="filters" id="filters" role="group" aria-label="장르 필터"><button class="filter active" type="button" data-filter="전체" aria-pressed="true">모두 보기</button><button class="filter" type="button" data-filter="액션" aria-pressed="false">⚡ 액션</button><button class="filter" type="button" data-filter="전략" aria-pressed="false">♠ 전략</button><button class="filter" type="button" data-filter="모험" aria-pressed="false">✦ 모험</button><button class="filter" type="button" data-filter="힐링" aria-pressed="false">❀ 힐링</button><button class="filter" type="button" data-filter="교육" aria-pressed="false">◎ 교육</button><button class="filter" type="button" data-filter="최근 실행" aria-pressed="false">◷ 최근 실행</button><button class="filter" type="button" data-filter="즐겨찾기" aria-pressed="false">♡ 즐겨찾기</button></div><label class="sort-box">정렬 <select id="sortSelect"><option value="default">기본 순서</option><option value="name">이름순</option><option value="recent">최근 실행순</option></select></label></div></div>
-<div class="results-line"><p id="resultsText" role="status" aria-live="polite">전체 9개 게임</p><span>PLAY • LEARN • EXPLORE</span></div><div class="cards-grid" id="gameGrid"><article class="game-card" data-game="witch" data-genre="액션 모험" data-name="마녀의 사냥 WITCH’S HUNT 마녀 아라와 네 개의 마법 지역을 돌파하세요. 몬스터를 사냥하고 재료를 모아 강력한 주문을 연성하는 액션 아케이드." style="--accent:var(--violet)">
-   <a class="card-cover" href="games/witch.html" aria-label="마녀의 사냥 게임 안내 보기"><img src="assets/covers/witch.webp" width="1200" height="675" decoding="async" alt="마녀의 사냥 테마 콘셉트 일러스트"><span class="cover-label">MOONLIT MAGIC</span></a>
-   <div class="card-content"><div class="card-top"><span class="genre-chip">액션</span><button class="favorite-btn" type="button" data-favorite="witch" aria-label="마녀의 사냥 즐겨찾기에 추가" aria-pressed="false" title="즐겨찾기">♡</button></div><h3>마녀의 사냥</h3><p class="game-en">WITCH’S HUNT</p><p class="card-desc">마녀 아라와 네 개의 마법 지역을 돌파하세요. 몬스터를 사냥하고 재료를 모아 강력한 주문을 연성하는 액션 아케이드.</p>
-   <div class="card-actions"><a class="btn btn-play" href="https://game-witch.moip.ai.kr/" target="_blank" rel="noopener noreferrer" aria-label="마녀의 사냥 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/witch.html">게임 안내 <span aria-hidden="true">↗</span></a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_Witch_Ara" target="_blank" rel="noopener noreferrer" aria-label="마녀의 사냥 GitHub 소스 보기" title="GitHub 소스 보기">GH</a></div></div></article><article class="game-card" data-game="chrono" data-genre="액션" data-name="2045 크로노 스트라이커 2045 CHRONO STRIKER 2045년의 미래 전투기가 1945년으로 시간 이동! 다섯 전장을 돌파하고 거대 보스와 맞서는 종스크롤 슈팅." style="--accent:var(--blue)">
-   <a class="card-cover" href="games/chrono.html" aria-label="2045 크로노 스트라이커 게임 안내 보기"><img src="assets/covers/chrono.webp" width="1200" height="675" decoding="async" alt="2045 크로노 스트라이커 테마 콘셉트 일러스트"><span class="cover-label">TIME-SLIP SHOOTER</span></a>
-   <div class="card-content"><div class="card-top"><span class="genre-chip">액션</span><button class="favorite-btn" type="button" data-favorite="chrono" aria-label="2045 크로노 스트라이커 즐겨찾기에 추가" aria-pressed="false" title="즐겨찾기">♡</button></div><h3>2045 크로노 스트라이커</h3><p class="game-en">2045 CHRONO STRIKER</p><p class="card-desc">2045년의 미래 전투기가 1945년으로 시간 이동! 다섯 전장을 돌파하고 거대 보스와 맞서는 종스크롤 슈팅.</p>
-   <div class="card-actions"><a class="btn btn-play" href="https://game-2045.moip.ai.kr/" target="_blank" rel="noopener noreferrer" aria-label="2045 크로노 스트라이커 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/chrono.html">게임 안내 <span aria-hidden="true">↗</span></a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_2045_Shooting" target="_blank" rel="noopener noreferrer" aria-label="2045 크로노 스트라이커 GitHub 소스 보기" title="GitHub 소스 보기">GH</a></div></div></article><article class="game-card" data-game="spider" data-genre="전략" data-name="스파이더 아케이드 SPIDER ARCADE · SUIT SOULS 104장의 카드로 스파이더 솔리테어를 완성하세요. 카드를 정리할 때마다 판타지 보스 전투가 펼쳐집니다." style="--accent:var(--green)">
-   <a class="card-cover" href="games/spider.html" aria-label="스파이더 아케이드 게임 안내 보기"><img src="assets/covers/spider.webp" width="1200" height="675" decoding="async" alt="스파이더 아케이드 테마 콘셉트 일러스트"><span class="cover-label">CARD &amp; BOSS</span></a>
-   <div class="card-content"><div class="card-top"><span class="genre-chip">전략</span><button class="favorite-btn" type="button" data-favorite="spider" aria-label="스파이더 아케이드 즐겨찾기에 추가" aria-pressed="false" title="즐겨찾기">♡</button></div><h3>스파이더 아케이드</h3><p class="game-en">SPIDER ARCADE · SUIT SOULS</p><p class="card-desc">104장의 카드로 스파이더 솔리테어를 완성하세요. 카드를 정리할 때마다 판타지 보스 전투가 펼쳐집니다.</p>
-   <div class="card-actions"><a class="btn btn-play" href="https://game-spider.moip.ai.kr/" target="_blank" rel="noopener noreferrer" aria-label="스파이더 아케이드 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/spider.html">게임 안내 <span aria-hidden="true">↗</span></a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_Spider_Card" target="_blank" rel="noopener noreferrer" aria-label="스파이더 아케이드 GitHub 소스 보기" title="GitHub 소스 보기">GH</a></div></div></article><article class="game-card" data-game="skill" data-genre="교육" data-name="스킬 코어 SKILL CORE · AI QUALITY ARCADE AI 심사품질 진단 과정을 33개의 가상 미션으로 익히는 교육 아케이드. 규칙·근거·검증을 직접 선택하세요." style="--accent:var(--amber)">
-   <a class="card-cover" href="games/skill.html" aria-label="스킬 코어 게임 안내 보기"><img src="assets/covers/skill.webp" width="1200" height="675" decoding="async" alt="스킬 코어 테마 콘셉트 일러스트"><span class="cover-label">LEARN &amp; PLAY</span></a>
-   <div class="card-content"><div class="card-top"><span class="genre-chip">교육</span><button class="favorite-btn" type="button" data-favorite="skill" aria-label="스킬 코어 즐겨찾기에 추가" aria-pressed="false" title="즐겨찾기">♡</button></div><h3>스킬 코어</h3><p class="game-en">SKILL CORE · AI QUALITY ARCADE</p><p class="card-desc">AI 심사품질 진단 과정을 33개의 가상 미션으로 익히는 교육 아케이드. 규칙·근거·검증을 직접 선택하세요.</p>
-   <div class="card-actions"><a class="btn btn-play" href="https://game-skills.moip.ai.kr/" target="_blank" rel="noopener noreferrer" aria-label="스킬 코어 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/skill.html">게임 안내 <span aria-hidden="true">↗</span></a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_EQ_Skill" target="_blank" rel="noopener noreferrer" aria-label="스킬 코어 GitHub 소스 보기" title="GitHub 소스 보기">GH</a></div></div></article><article class="game-card" data-game="starlight" data-genre="모험 전략" data-name="별빛 공녀 STARLIGHT PRINCESS 8년의 시간, 수많은 선택, 22개의 미래. 교육·일·사교·모험을 계획하며 공녀의 성장 이야기를 완성하세요." style="--accent:var(--pink)">
-   <a class="card-cover" href="games/starlight.html" aria-label="별빛 공녀 게임 안내 보기"><img src="assets/covers/starlight.webp" width="1200" height="675" decoding="async" alt="별빛 공녀 테마 콘셉트 일러스트"><span class="cover-label">LIFE SIMULATION</span></a>
-   <div class="card-content"><div class="card-top"><span class="genre-chip">모험</span><button class="favorite-btn" type="button" data-favorite="starlight" aria-label="별빛 공녀 즐겨찾기에 추가" aria-pressed="false" title="즐겨찾기">♡</button></div><h3>별빛 공녀</h3><p class="game-en">STARLIGHT PRINCESS</p><p class="card-desc">8년의 시간, 수많은 선택, 22개의 미래. 교육·일·사교·모험을 계획하며 공녀의 성장 이야기를 완성하세요.</p>
-   <div class="card-actions"><a class="btn btn-play" href="https://game-starlight.moip.ai.kr/" target="_blank" rel="noopener noreferrer" aria-label="별빛 공녀 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/starlight.html">게임 안내 <span aria-hidden="true">↗</span></a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Starlight_Princess_Games" target="_blank" rel="noopener noreferrer" aria-label="별빛 공녀 GitHub 소스 보기" title="GitHub 소스 보기">GH</a></div></div></article><article class="game-card" data-game="dutchman" data-genre="모험" data-name="금광을 찾아서 LOST DUTCHMAN’S GOLD 1896년 애리조나의 사막으로 떠나는 자유 탐험. 금을 채굴하고 지도를 해독하며 전설의 금광을 찾아보세요." style="--accent:var(--gold)">
-   <a class="card-cover" href="games/dutchman.html" aria-label="금광을 찾아서 게임 안내 보기"><img src="assets/covers/dutchman.webp" width="1200" height="675" decoding="async" alt="금광을 찾아서 테마 콘셉트 일러스트"><span class="cover-label">WESTERN EXPLORATION</span></a>
-   <div class="card-content"><div class="card-top"><span class="genre-chip">모험</span><button class="favorite-btn" type="button" data-favorite="dutchman" aria-label="금광을 찾아서 즐겨찾기에 추가" aria-pressed="false" title="즐겨찾기">♡</button></div><h3>금광을 찾아서</h3><p class="game-en">LOST DUTCHMAN’S GOLD</p><p class="card-desc">1896년 애리조나의 사막으로 떠나는 자유 탐험. 금을 채굴하고 지도를 해독하며 전설의 금광을 찾아보세요.</p>
-   <div class="card-actions"><a class="btn btn-play" href="https://game-lostdutchman.moip.ai.kr/" target="_blank" rel="noopener noreferrer" aria-label="금광을 찾아서 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/dutchman.html">게임 안내 <span aria-hidden="true">↗</span></a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_LostDutchman" target="_blank" rel="noopener noreferrer" aria-label="금광을 찾아서 GitHub 소스 보기" title="GitHub 소스 보기">GH</a></div></div></article><article class="game-card" data-game="battles" data-genre="액션" data-name="배틀최강전 BATTLES · FIGHTERS ARENA 개성 넘치는 15인의 파이터가 등장하는 대전 격투 아케이드. 적을 상대하고 승부의 정점을 노려보세요." style="--accent:var(--coral)">
-   <a class="card-cover" href="games/battles.html" aria-label="배틀최강전 게임 안내 보기"><img src="assets/covers/battles.webp" width="1200" height="675" decoding="async" alt="배틀최강전 테마 콘셉트 일러스트"><span class="cover-label">FIGHTING ARENA</span></a>
-   <div class="card-content"><div class="card-top"><span class="genre-chip">액션</span><button class="favorite-btn" type="button" data-favorite="battles" aria-label="배틀최강전 즐겨찾기에 추가" aria-pressed="false" title="즐겨찾기">♡</button></div><h3>배틀최강전</h3><p class="game-en">BATTLES · FIGHTERS ARENA</p><p class="card-desc">개성 넘치는 15인의 파이터가 등장하는 대전 격투 아케이드. 적을 상대하고 승부의 정점을 노려보세요.</p>
-   <div class="card-actions"><a class="btn btn-play" href="https://enter.moip.ai.kr/battles/index.html" target="_blank" rel="noopener noreferrer" aria-label="배틀최강전 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/battles.html">게임 안내 <span aria-hidden="true">↗</span></a><a class="btn btn-repo" href="https://github.com/teamprotofelix/enter" target="_blank" rel="noopener noreferrer" aria-label="배틀최강전 GitHub 소스 보기" title="GitHub 소스 보기">GH</a></div></div></article><article class="game-card" data-game="striker" data-genre="교육 액션" data-name="심사기준 스트라이커 EXAM STRIKER · OX ARCADE 특허·실용신안 심사기준을 OX 퀴즈 슈팅으로 풀어보는 지식 아케이드. 알맞은 판단으로 미션을 돌파하세요." style="--accent:var(--cyan)">
-   <a class="card-cover" href="games/striker.html" aria-label="심사기준 스트라이커 게임 안내 보기"><img src="assets/covers/striker.webp" width="1200" height="675" decoding="async" alt="심사기준 스트라이커 테마 콘셉트 일러스트"><span class="cover-label">PATENT OX CHALLENGE</span></a>
-   <div class="card-content"><div class="card-top"><span class="genre-chip">교육</span><button class="favorite-btn" type="button" data-favorite="striker" aria-label="심사기준 스트라이커 즐겨찾기에 추가" aria-pressed="false" title="즐겨찾기">♡</button></div><h3>심사기준 스트라이커</h3><p class="game-en">EXAM STRIKER · OX ARCADE</p><p class="card-desc">특허·실용신안 심사기준을 OX 퀴즈 슈팅으로 풀어보는 지식 아케이드. 알맞은 판단으로 미션을 돌파하세요.</p>
-   <div class="card-actions"><a class="btn btn-play" href="https://enter.moip.ai.kr/exam_striker/index.html" target="_blank" rel="noopener noreferrer" aria-label="심사기준 스트라이커 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/striker.html">게임 안내 <span aria-hidden="true">↗</span></a><a class="btn btn-repo" href="https://github.com/teamprotofelix/enter" target="_blank" rel="noopener noreferrer" aria-label="심사기준 스트라이커 GitHub 소스 보기" title="GitHub 소스 보기">GH</a></div></div></article><article class="game-card" data-game="witch-heal" data-genre="힐링 모험" data-name="마녀의 여행 WITCH&#x27;S JOURNEY · 작은 행복의 길 숲과 호수, 달빛 정원과 해안을 산책하며 꽃·별가루를 모으고 동물 친구들을 만나는 따뜻한 힐링 점프 게임." style="--accent:var(--amber)">
-   <a class="card-cover" href="games/witch-heal.html" aria-label="마녀의 여행 게임 안내 보기"><img src="assets/covers/witch-heal.webp" width="1200" height="675" decoding="async" alt="마녀의 여행 사용자가 제공한 타이틀 일러스트"><span class="cover-new">NEW GAME</span><span class="cover-label">A COZY MAGIC JOURNEY</span></a>
-   <div class="card-content"><div class="card-top"><span class="genre-chip">힐링</span><button class="favorite-btn" type="button" data-favorite="witch-heal" aria-label="마녀의 여행 즐겨찾기에 추가" aria-pressed="false" title="즐겨찾기">♡</button></div><h3>마녀의 여행</h3><p class="game-en">WITCH&#x27;S JOURNEY · 작은 행복의 길</p><p class="card-desc">숲과 호수, 달빛 정원과 해안을 산책하며 꽃·별가루를 모으고 동물 친구들을 만나는 따뜻한 힐링 점프 게임.</p>
-   <div class="card-actions"><a class="btn btn-play" href="https://game-witch-heal.moip.ai.kr/" target="_blank" rel="noopener noreferrer" aria-label="마녀의 여행 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/witch-heal.html">게임 안내 <span aria-hidden="true">↗</span></a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_Witch_Heal" target="_blank" rel="noopener noreferrer" aria-label="마녀의 여행 GitHub 소스 보기" title="GitHub 소스 보기">GH</a></div></div></article></div><div class="empty-state" id="emptyState" hidden><span aria-hidden="true">✳</span><h3>조건에 맞는 게임이 없습니다.</h3><p>검색어 또는 장르를 바꾸면 다른 세계를 찾을 수 있습니다.</p><button class="btn btn-primary" id="resetBtn" type="button">전체 게임 보기</button></div></div></section>
-<section class="guide-section" id="how"><div class="container"><div class="guide-heading"><p class="eyebrow">YOUR PORTAL, YOUR RULES</p><h2>게임은 가볍게. 탐험은 자유롭게.</h2><p>모든 게임은 각자의 사이트에서 독립 실행됩니다. 포털은 소개와 길찾기를 담당합니다.</p></div><div class="guide-panels"><div class="guide-panel"><span class="guide-icon">01</span><h3>게임 찾아보기</h3><p>9개 게임을 장르별로 분류하고, 검색이나 즐겨찾기로 빠르게 찾을 수 있습니다.</p></div><div class="guide-panel"><span class="guide-icon">02</span><h3>방법 먼저 확인</h3><p>각 게임의 안내 페이지에서 스토리, 목표, PC·모바일 조작 방법을 확인하세요.</p></div><div class="guide-panel"><span class="guide-icon">03</span><h3>새 탭에서 플레이</h3><p>플레이 버튼을 누르면 원래 게임 사이트가 새 탭에서 열립니다. 원본 게임에는 영향이 없습니다.</p></div></div><div class="guide-bottom"><span>✦ 새로운 게임을 추가할 때도 카드와 안내 페이지를 쉽게 확장할 수 있도록 구성했습니다.</span><a href="https://github.com/teamprotofelix" target="_blank" rel="noopener noreferrer">프로젝트 소스 둘러보기 ↗</a></div></div></section></main><footer class="footer"><div class="container footer-main"><div><div class="footer-brand">✦ EON <span>GAMES</span></div><p>서로 다른 세계를 잇는 작은 게임 우주.<br>게임은 각각의 독립 사이트에서 실행됩니다.</p></div><div class="footer-links"><a href="#games">모든 게임</a><a href="#how">이용 안내</a><a href="https://github.com/teamprotofelix" target="_blank" rel="noopener noreferrer">TeamProtoFelix ↗</a></div></div><div class="container footer-bottom"><small>© 2026 EON Games Portal · Built as a static website</small><small>포털 표지는 안내용 콘셉트 일러스트입니다. 실제 게임 화면과 다를 수 있습니다.</small></div></footer>
-<div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div><script src="data/games.js"></script><script src="app.js" defer></script></body></html>
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f6fd">
+  <meta name="description" content="EON Games · 게임과 먹선 수련장을 한곳에서.">
+  <title>EON GAMES — Living Arcade</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+</head>
+<body>
+  <a class="skip-link" href="#games">게임 목록으로 건너뛰기</a>
+  <header class="site-header"><div class="container header-row">
+  <a class="brand" href="index.html"><img src="assets/icon-192.png" alt="" width="44" height="44"><b>EON <span>GAMES</span></b></a>
+  <nav aria-label="주요 메뉴"><a href="index.html#games">게임</a><a href="index.html#dojo">수련장</a></nav>
+  <label class="theme-control" hidden><span class="sr-only">색상 모드</span><select data-theme-select><option value="system">시스템</option><option value="light">라이트</option><option value="dark">다크</option></select></label>
+</div></header>
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <p class="hero-label">LIVING ARCADE</p>
+          <h1>EON <em>GAMES</em></h1>
+          <p class="hero-copy">15개의 게임을 골라 플레이하고, 먹선 수련장에서 직접 대련하세요.</p>
+          <a class="btn btn-primary" href="#games">게임 둘러보기 ↓</a>
+        </div>
+        <div class="hero-art">
+          <img src="assets/portal-hero.webp" alt="네온빛 아케이드와 게임 세계" width="1500" height="900" fetchpriority="high">
+          <span class="sprite sprite-cabinet" data-sprite="cabinet" aria-hidden="true"></span>
+          <span class="sprite sprite-ship" data-sprite="ship" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+    <section class="container world-section" id="games" aria-labelledby="gamesTitle">
+      <div class="section-heading">
+        <h2 id="gamesTitle">오늘의 게임 <span class="ghost-track" aria-hidden="true"><span class="sprite" data-sprite="ghost"></span></span></h2>
+        <button class="btn btn-random" id="randomBtn" type="button" hidden><span class="sprite" data-sprite="dice" aria-hidden="true"></span>랜덤 선택</button>
+      </div>
+      <div class="cards-grid" id="gameGrid"><article class="game-card" data-game="battles" style="--card-accent:var(--coral)">
+  <a class="card-cover" href="games/battles.html" aria-label="배틀최강전 게임 안내"><img src="assets/covers/battles.webp" srcset="assets/thumbs/battles.webp 1x, assets/covers/battles.webp 2x" loading="eager" decoding="async" alt="배틀최강전 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">액션</span><span>운영 중</span><span>싱글플레이</span></div><button class="favorite-btn" data-favorite="battles" type="button" aria-label="배틀최강전 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>배틀최강전</h3><p class="game-en">Battle Supreme</p><p class="card-desc">15인의 개성 넘치는 파이터가 펼치는 대전 격투 게임. 각자 고유한 기술과 대사를 가진 캐릭터를 골라 최강에 도전하세요!</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://enter.moip.ai.kr/battles/index.html" data-play-link="battles" target="_blank" rel="noopener noreferrer" aria-label="배틀최강전 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/battles.html">게임 안내</a><a class="btn btn-repo" href="https://github.com/teamprotofelix/enter" aria-label="배틀최강전 원본 GitHub" target="_blank" rel="noopener noreferrer">GH</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="striker" style="--card-accent:var(--cyan)">
+  <a class="card-cover" href="games/striker.html" aria-label="심사기준 스트라이커 게임 안내"><img src="assets/covers/striker.webp" srcset="assets/thumbs/striker.webp 1x, assets/covers/striker.webp 2x" loading="eager" decoding="async" alt="심사기준 스트라이커 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">교육</span><span>운영 중</span></div><button class="favorite-btn" data-favorite="striker" type="button" aria-label="심사기준 스트라이커 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>심사기준 스트라이커</h3><p class="game-en">Exam Standards Striker</p><p class="card-desc">특허·실용신안 심사기준 OX 퀴즈를 슈팅으로 때려잡는 지식 게임. 문제를 맞히며 스테이지를 돌파해 보세요!</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://enter.moip.ai.kr/exam_striker/index.html" data-play-link="striker" target="_blank" rel="noopener noreferrer" aria-label="심사기준 스트라이커 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/striker.html">게임 안내</a><a class="btn btn-repo" href="https://github.com/teamprotofelix/enter" aria-label="심사기준 스트라이커 원본 GitHub" target="_blank" rel="noopener noreferrer">GH</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="skill" style="--card-accent:var(--amber)">
+  <a class="card-cover" href="games/skill.html" aria-label="마리의 SKILL CORE: 데이터 방어전 게임 안내"><img src="assets/covers/skill.webp" srcset="assets/thumbs/skill.webp 1x, assets/covers/skill.webp 2x" loading="eager" decoding="async" alt="마리의 SKILL CORE: 데이터 방어전 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">교육</span><span>신규</span></div><button class="favorite-btn" data-favorite="skill" type="button" aria-label="마리의 SKILL CORE: 데이터 방어전 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>마리의 SKILL CORE: 데이터 방어전</h3><p class="game-en">SKILL CORE: Data Defense</p><p class="card-desc">마리와 함께 7개 작전 구역의 데이터 게이트를 돌파하며 AI 품질진단의 구조를 배워보세요.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-skills.moip.ai.kr/" data-play-link="skill" target="_blank" rel="noopener noreferrer" aria-label="마리의 SKILL CORE: 데이터 방어전 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/skill.html">게임 안내</a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_EQ_Skill" aria-label="마리의 SKILL CORE: 데이터 방어전 원본 GitHub" target="_blank" rel="noopener noreferrer">GH</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="rejection-legion" style="--card-accent:var(--blue)">
+  <a class="card-cover" href="games/rejection-legion.html" aria-label="심사관 VS 거절이유 군단 게임 안내"><img src="assets/covers/rejection-legion.webp" srcset="assets/thumbs/rejection-legion.webp 1x, assets/covers/rejection-legion.webp 2x" loading="lazy" decoding="async" alt="심사관 VS 거절이유 군단 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">액션</span><span>신규</span></div><button class="favorite-btn" data-favorite="rejection-legion" type="button" aria-label="심사관 VS 거절이유 군단 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>심사관 VS 거절이유 군단</h3><p class="game-en">Patent Examiner: Rejection Legion</p><p class="card-desc">심사관을 선택하고 몰려오는 오류의 군단에 맞서 심사품질을 지키세요.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-pe-vs.moip.ai.kr/" data-play-link="rejection-legion" target="_blank" rel="noopener noreferrer" aria-label="심사관 VS 거절이유 군단 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/rejection-legion.html">게임 안내</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="claim-match" style="--card-accent:var(--violet)">
+  <a class="card-cover" href="games/claim-match.html" aria-label="Claim Match: 청구항 퍼즐 게임 안내"><img src="assets/covers/claim-match.webp" srcset="assets/thumbs/claim-match.webp 1x, assets/covers/claim-match.webp 2x" loading="lazy" decoding="async" alt="Claim Match: 청구항 퍼즐 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">전략</span><span>신규</span></div><button class="favorite-btn" data-favorite="claim-match" type="button" aria-label="Claim Match: 청구항 퍼즐 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>Claim Match: 청구항 퍼즐</h3><p class="game-en">Claim Match: Patent Puzzle Saga</p><p class="card-desc">같은 타일을 세 개 이상 맞춰 4개 월드와 40개 스테이지를 모험하세요.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-pe-puzzle.moip.ai.kr/" data-play-link="claim-match" target="_blank" rel="noopener noreferrer" aria-label="Claim Match: 청구항 퍼즐 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/claim-match.html">게임 안내</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="cafe-bara" style="--card-accent:var(--amber)">
+  <a class="card-cover" href="games/cafe-bara.html" aria-label="Cafe BARA: 작은 카페의 하루 게임 안내"><img src="assets/covers/cafe-bara.webp" srcset="assets/thumbs/cafe-bara.webp 1x, assets/covers/cafe-bara.webp 2x" loading="lazy" decoding="async" alt="Cafe BARA: 작은 카페의 하루 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">힐링</span><span>신규</span></div><button class="favorite-btn" data-favorite="cafe-bara" type="button" aria-label="Cafe BARA: 작은 카페의 하루 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>Cafe BARA: 작은 카페의 하루</h3><p class="game-en">Cafe BARA: A Day at the Café</p><p class="card-desc">카피바라 바라와 함께 커피와 디저트를 만들어 손님에게 내고, 새로운 메뉴를 열어보세요.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-cafebara.moip.ai.kr/" data-play-link="cafe-bara" target="_blank" rel="noopener noreferrer" aria-label="Cafe BARA: 작은 카페의 하루 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/cafe-bara.html">게임 안내</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="cafe-bara-danaka" style="--card-accent:var(--cyan)">
+  <a class="card-cover" href="games/cafe-bara-danaka.html" aria-label="카페바라-다낚아! 게임 안내"><img src="assets/covers/cafe-bara-danaka.webp" srcset="assets/thumbs/cafe-bara-danaka.webp 1x, assets/covers/cafe-bara-danaka.webp 2x" loading="lazy" decoding="async" alt="카페바라-다낚아! 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">힐링</span><span>신규</span></div><button class="favorite-btn" data-favorite="cafe-bara-danaka" type="button" aria-label="카페바라-다낚아! 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>카페바라-다낚아!</h3><p class="game-en">Cafe BARA: World Fishing Collection</p><p class="card-desc">바라와 함께 세계 8곳의 낚시터를 여행하며 33종 어류 도감을 채워보세요.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-cafebara-danaka.moip.ai.kr/" data-play-link="cafe-bara-danaka" target="_blank" rel="noopener noreferrer" aria-label="카페바라-다낚아! 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/cafe-bara-danaka.html">게임 안내</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="ink-fist" style="--card-accent:var(--green)">
+  <a class="card-cover" href="games/ink-fist.html" aria-label="먹선의 무인 게임 안내"><img src="assets/covers/ink-fist.webp" srcset="assets/thumbs/ink-fist.webp 1x, assets/covers/ink-fist.webp 2x" loading="lazy" decoding="async" alt="먹선의 무인 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">액션</span><span>신규</span></div><button class="favorite-btn" data-favorite="ink-fist" type="button" aria-label="먹선의 무인 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>먹선의 무인</h3><p class="game-en">Ink Fist</p><p class="card-desc">흑백 3D 횡스크롤 무술 액션. 열 개의 관문을 돌파하고 무극의 달인에 도전하세요.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-ink-fist.moip.ai.kr/" data-play-link="ink-fist" target="_blank" rel="noopener noreferrer" aria-label="먹선의 무인 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/ink-fist.html">게임 안내</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="ashen-frontier" style="--card-accent:var(--gold)">
+  <a class="card-cover" href="games/ashen-frontier.html" aria-label="잿빛 변경 게임 안내"><img src="assets/covers/ashen-frontier.webp" srcset="assets/thumbs/ashen-frontier.webp 1x, assets/covers/ashen-frontier.webp 2x" loading="lazy" decoding="async" alt="잿빛 변경 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">전략</span><span>신규</span><span>싱글플레이</span></div><button class="favorite-btn" data-favorite="ashen-frontier" type="button" aria-label="잿빛 변경 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>잿빛 변경</h3><p class="game-en">Ashen Frontier</p><p class="card-desc">부하와 함께 네 지역을 탐험하고 자원과 전리품을 모아 개척막을 키우고 지키세요.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://ashen-frontier.eqai-6414.chatgpt.site/" data-play-link="ashen-frontier" target="_blank" rel="noopener noreferrer" aria-label="잿빛 변경 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/ashen-frontier.html">게임 안내</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="witch" style="--card-accent:var(--violet)">
+  <a class="card-cover" href="games/witch.html" aria-label="마녀의 사냥 게임 안내"><img src="assets/covers/witch.webp" srcset="assets/thumbs/witch.webp 1x, assets/covers/witch.webp 2x" loading="lazy" decoding="async" alt="마녀의 사냥 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">액션</span></div><button class="favorite-btn" data-favorite="witch" type="button" aria-label="마녀의 사냥 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>마녀의 사냥</h3><p class="game-en">WITCH’S HUNT</p><p class="card-desc">마녀 아라와 네 개의 마법 지역을 돌파하세요. 몬스터를 사냥하고 재료를 모아 강력한 주문을 연성하는 액션 아케이드.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-witch.moip.ai.kr/" data-play-link="witch" target="_blank" rel="noopener noreferrer" aria-label="마녀의 사냥 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/witch.html">게임 안내</a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_Witch_Ara" aria-label="마녀의 사냥 원본 GitHub" target="_blank" rel="noopener noreferrer">GH</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="chrono" style="--card-accent:var(--blue)">
+  <a class="card-cover" href="games/chrono.html" aria-label="2045 크로노 스트라이커 게임 안내"><img src="assets/covers/chrono.webp" srcset="assets/thumbs/chrono.webp 1x, assets/covers/chrono.webp 2x" loading="lazy" decoding="async" alt="2045 크로노 스트라이커 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">액션</span></div><button class="favorite-btn" data-favorite="chrono" type="button" aria-label="2045 크로노 스트라이커 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>2045 크로노 스트라이커</h3><p class="game-en">2045 CHRONO STRIKER</p><p class="card-desc">2045년의 미래 전투기가 1945년으로 시간 이동! 다섯 전장을 돌파하고 거대 보스와 맞서는 종스크롤 슈팅.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-2045.moip.ai.kr/" data-play-link="chrono" target="_blank" rel="noopener noreferrer" aria-label="2045 크로노 스트라이커 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/chrono.html">게임 안내</a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_2045_Shooting" aria-label="2045 크로노 스트라이커 원본 GitHub" target="_blank" rel="noopener noreferrer">GH</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="spider" style="--card-accent:var(--green)">
+  <a class="card-cover" href="games/spider.html" aria-label="스파이더 아케이드 게임 안내"><img src="assets/covers/spider.webp" srcset="assets/thumbs/spider.webp 1x, assets/covers/spider.webp 2x" loading="lazy" decoding="async" alt="스파이더 아케이드 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">전략</span></div><button class="favorite-btn" data-favorite="spider" type="button" aria-label="스파이더 아케이드 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>스파이더 아케이드</h3><p class="game-en">SPIDER ARCADE · SUIT SOULS</p><p class="card-desc">104장의 카드로 스파이더 솔리테어를 완성하세요. 카드를 정리할 때마다 판타지 보스 전투가 펼쳐집니다.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-spider.moip.ai.kr/" data-play-link="spider" target="_blank" rel="noopener noreferrer" aria-label="스파이더 아케이드 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/spider.html">게임 안내</a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_Spider_Card" aria-label="스파이더 아케이드 원본 GitHub" target="_blank" rel="noopener noreferrer">GH</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="starlight" style="--card-accent:var(--pink)">
+  <a class="card-cover" href="games/starlight.html" aria-label="별빛 공녀 게임 안내"><img src="assets/covers/starlight.webp" srcset="assets/thumbs/starlight.webp 1x, assets/covers/starlight.webp 2x" loading="lazy" decoding="async" alt="별빛 공녀 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">모험</span></div><button class="favorite-btn" data-favorite="starlight" type="button" aria-label="별빛 공녀 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>별빛 공녀</h3><p class="game-en">STARLIGHT PRINCESS</p><p class="card-desc">8년의 시간, 수많은 선택, 22개의 미래. 교육·일·사교·모험을 계획하며 공녀의 성장 이야기를 완성하세요.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-starlight.moip.ai.kr/" data-play-link="starlight" target="_blank" rel="noopener noreferrer" aria-label="별빛 공녀 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/starlight.html">게임 안내</a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Starlight_Princess_Games" aria-label="별빛 공녀 원본 GitHub" target="_blank" rel="noopener noreferrer">GH</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="dutchman" style="--card-accent:var(--gold)">
+  <a class="card-cover" href="games/dutchman.html" aria-label="금광을 찾아서 게임 안내"><img src="assets/covers/dutchman.webp" srcset="assets/thumbs/dutchman.webp 1x, assets/covers/dutchman.webp 2x" loading="lazy" decoding="async" alt="금광을 찾아서 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">모험</span></div><button class="favorite-btn" data-favorite="dutchman" type="button" aria-label="금광을 찾아서 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>금광을 찾아서</h3><p class="game-en">LOST DUTCHMAN’S GOLD</p><p class="card-desc">1896년 애리조나의 사막으로 떠나는 자유 탐험. 금을 채굴하고 지도를 해독하며 전설의 금광을 찾아보세요.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-lostdutchman.moip.ai.kr/" data-play-link="dutchman" target="_blank" rel="noopener noreferrer" aria-label="금광을 찾아서 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/dutchman.html">게임 안내</a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_LostDutchman" aria-label="금광을 찾아서 원본 GitHub" target="_blank" rel="noopener noreferrer">GH</a></div>
+  </div>
+</article>
+<article class="game-card" data-game="witch-heal" style="--card-accent:var(--amber)">
+  <a class="card-cover" href="games/witch-heal.html" aria-label="마녀의 여행 게임 안내"><img src="assets/covers/witch-heal.webp" srcset="assets/thumbs/witch-heal.webp 1x, assets/covers/witch-heal.webp 2x" loading="lazy" decoding="async" alt="마녀의 여행 대표 아트"></a>
+  <div class="card-content">
+    <div class="card-top"><div class="card-tags"><span class="genre-chip">힐링</span></div><button class="favorite-btn" data-favorite="witch-heal" type="button" aria-label="마녀의 여행 즐겨찾기 추가" aria-pressed="false" hidden>♡</button></div>
+    <h3>마녀의 여행</h3><p class="game-en">WITCH&#x27;S JOURNEY · 작은 행복의 길</p><p class="card-desc">숲과 호수, 달빛 정원과 해안을 산책하며 꽃·별가루를 모으고 동물 친구들을 만나는 따뜻한 힐링 점프 게임.</p>
+    <div class="card-actions"><a class="btn btn-play" href="https://game-witch-heal.moip.ai.kr/" data-play-link="witch-heal" target="_blank" rel="noopener noreferrer" aria-label="마녀의 여행 새 탭에서 플레이">▶ 플레이</a><a class="btn btn-guide" href="games/witch-heal.html">게임 안내</a><a class="btn btn-repo" href="https://github.com/teamprotofelix/Game_Witch_Heal" aria-label="마녀의 여행 원본 GitHub" target="_blank" rel="noopener noreferrer">GH</a></div>
+  </div>
+</article></div>
+    </section>
+    <section class="dojo-section" id="dojo" aria-labelledby="dojoTitle">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="dojoTitle">먹선 수련장 <small>INK DOJO</small></h2>
+          <span class="sprite dojo-heart" data-sprite="heart" aria-hidden="true"></span>
+        </div>
+        <div class="dojo" id="inkDojo" data-mode="ready">
+          <div class="dojo-stage">
+            <canvas tabindex="0" aria-label="먹선 수련장 게임 화면" aria-describedby="dojoHelp"></canvas>
+            <div class="dojo-hud">
+              <div><span>무인</span><meter min="0" max="100" value="100" data-health="player" aria-label="무인 체력"></meter></div>
+              <div class="dojo-mode" data-mode-label>대련 준비</div>
+              <div><span>상대</span><meter min="0" max="100" value="100" data-health="enemy" aria-label="상대 체력"></meter></div>
+            </div>
+            <div class="dojo-message" data-message hidden><p data-message-text></p><button type="button" data-retry>재도전</button></div>
+            <div class="dojo-touch" aria-label="터치 조작" hidden>
+              <div><button type="button" data-input="left" aria-label="왼쪽으로 이동">◀</button><button type="button" data-input="right" aria-label="오른쪽으로 이동">▶</button></div>
+              <div><button type="button" data-input="evade">회피</button><button type="button" data-input="jump">점프</button><button type="button" data-input="hit">공격</button><button type="button" data-input="heavy">강공격</button></div>
+            </div>
+          </div>
+          <div class="dojo-bar">
+            <div class="dojo-stats"><span>점수 <b data-score>0</b></span><span>콤보 <b data-combo>0</b></span><span>최고 <b data-best>0</b></span></div>
+            <div class="dojo-buttons"><button type="button" data-start>직접 플레이</button><button type="button" data-pause disabled>일시정지</button><button type="button" data-demo disabled>시연으로</button><button type="button" data-sound aria-pressed="false">소리 켜기</button></div>
+          </div>
+          <p id="dojoHelp">A / D 또는 ← → 이동 · Shift 달리기 · J 공격 · U 강공격 · K 점프 · L 회피 · P / Esc 일시정지</p>
+          <p class="dojo-fallback" data-fallback hidden>이 브라우저에서 3D 화면을 표시할 수 없습니다. <a href="https://game-ink-fist.moip.ai.kr/" target="_blank" rel="noopener noreferrer">먹선의 무인 열기 ↗</a></p>
+          <noscript><p>수련장을 플레이하려면 JavaScript를 켜세요.</p></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container">© 2026 EON Games <a href="https://github.com/teamprotofelix/Games_Collection" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="data/games.js" defer></script>
+  <script src="detail.js" defer></script>
+  <script src="app.js" defer></script>
+  <script type="module" src="minigame/ink-dojo/main.js"></script>
+</body>
+</html>
